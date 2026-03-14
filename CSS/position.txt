@@ -1,0 +1,12 @@
+i.Flow Related
+1.static
+2.Relative
+3.Absolute
+
+ii.
+1.Fixed
+2.Sticky
+
+@z-index
+
+#layot
