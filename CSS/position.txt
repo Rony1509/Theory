@@ -10,3 +10,7 @@ ii.
 @z-index
 
 #layot
+flexbox:
+justify content-
+align-item
+flexwrap
